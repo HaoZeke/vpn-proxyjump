@@ -5,9 +5,8 @@
 (setq org-html-head
       (concat
        "<link rel=\"stylesheet\" href=\"https://unpkg.com/@knadh/oat/oat.min.css\">\n"
-       "<script defer src=\"https://analytics.turtletech.us/script.js\" data-website-id=\"95d3a0c3-ed28-473d-95dc-9fdb1dcbec9e\"></script>\n"
-"<script defer src=\"https://antics-api.turtletech.us/antics.js\"></script>\n"
-       "<script>window.umami=window.umami||{track:function(){}};document.addEventListener('click',function(e){var a=e.target.closest('a');if(a&&a.hostname!==location.hostname)umami.track('Outbound Link',{url:a.href})});</script>\n"
+       "<script defer src=\"https://antics-api.turtletech.us/antics.js\"></script>\n"
+       "<script>window.antics=window.antics||{event:function(){}};document.addEventListener('click',function(e){var a=e.target.closest('a');if(a&&a.hostname!==location.hostname)antics.event('Outbound Link',{url:a.href})});</script>\n"
        "<style>\n"
        "/* Hide until JS restructures DOM into oat sidebar layout */\n"
        "body:not([data-sidebar-layout]) { opacity: 0; }\n"
@@ -118,7 +117,7 @@
        "<div style=\"text-align:center;padding:1rem 0;color:#666;font-size:0.85em;\">"
        "<span style=\"display:inline-flex;align-items:center;gap:0.3em\">"
        "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1em\" height=\"1em\" viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M7,20H4V4h3V20z M14,20h-3V12h3V20z M21,20h-3V8h3V20z\"/></svg>"
-       "<span>Analytics by <a href=\"https://umami.is/\" target=\"_blank\" rel=\"noopener noreferrer\">Umami</a></span>"
+       "<span>Analytics by <a href=\"https://antics.turtletech.us/\" target=\"_blank\" rel=\"noopener noreferrer\">Antics</a></span>"
        "</span> "
        "<span style=\"display:inline-flex;align-items:center;gap:0.3em\">"
        "<span>provided by</span> "
