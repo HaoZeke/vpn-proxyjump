@@ -30,6 +30,7 @@ jobs:
           mkdir -p _site
           mv readme.html _site/index.html
           cp CNAME LICENSE _site/
+          cp -R badges _site/
           test -s _site/LICENSE
           grep -F 'href="LICENSE"' _site/index.html
 
