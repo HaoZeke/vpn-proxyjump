@@ -3,6 +3,12 @@
 #+OPTIONS: toc:2
 
 * About
+:PROPERTIES:
+:CUSTOM_ID: about
+:END:
+
+Use the [[#tutorial][tutorial]] for a first connection. The [[#reference][reference]] lists the settings,
+and [[#troubleshooting][troubleshooting]] covers failed connections. The [[https://github.com/HaoZeke/vpn-proxyjump/blob/main/readme.org][Org source]] is on GitHub.
 
 A container image combining a VPN client ([[https://www.infradead.org/openconnect/][OpenConnect]] or [[https://github.com/adrienverge/openfortivpn][OpenFortiVPN]]) with an OpenSSH server, designed as an SSH =ProxyJump= host through a VPN tunnel.
 
@@ -17,6 +23,9 @@ local machine
 #+end_src
 
 * Tutorial
+:PROPERTIES:
+:CUSTOM_ID: tutorial
+:END:
 
 ** What you will produce
 
@@ -79,6 +88,9 @@ ssh internal-host
 That is it. SSH traffic routes through the container's VPN tunnel.
 
 * How-to guides
+:PROPERTIES:
+:CUSTOM_ID: how-to-guides
+:END:
 
 ** Non-interactive login (password + TOTP)
 
@@ -212,6 +224,9 @@ docker run --rm -it \
 #+end_src
 
 * Reference
+:PROPERTIES:
+:CUSTOM_ID: reference
+:END:
 
 ** Environment variables
 
@@ -246,6 +261,9 @@ docker inspect --format='{{.State.Health.Status}}' vpn-jump
 GitHub Actions workflow builds multi-arch images (=linux/amd64=, =linux/arm64=) on push to =main= and publishes to GHCR and Docker Hub on =v*= tags. Secrets needed: =DOCKERHUB_USERNAME=, =DOCKERHUB_TOKEN=.
 
 * Troubleshooting
+:PROPERTIES:
+:CUSTOM_ID: troubleshooting
+:END:
 
 | Symptom                    | Cause                           | Fix                                                       |
 |----------------------------+---------------------------------+-----------------------------------------------------------|
@@ -258,6 +276,9 @@ GitHub Actions workflow builds multi-arch images (=linux/amd64=, =linux/arm64=) 
 | =/proc/.../flush= errors   | Read-only /proc in container     | Harmless, does not affect VPN                              |
 
 * Changelog
+:PROPERTIES:
+:CUSTOM_ID: changelog
+:END:
 
 ** v2.1.0
 
@@ -281,5 +302,8 @@ GitHub Actions workflow builds multi-arch images (=linux/amd64=, =linux/arm64=) 
 - =socat= and =mosh= included.
 
 * License
+:PROPERTIES:
+:CUSTOM_ID: license
+:END:
 
 MIT. See [[file:LICENSE][LICENSE]].

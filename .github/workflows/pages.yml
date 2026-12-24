@@ -29,7 +29,9 @@ jobs:
           pixi run htmlize
           mkdir -p _site
           mv readme.html _site/index.html
-          cp CNAME _site/
+          cp CNAME LICENSE _site/
+          test -s _site/LICENSE
+          grep -F 'href="LICENSE"' _site/index.html
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
