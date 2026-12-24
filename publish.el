@@ -5,7 +5,24 @@
 (setq org-html-head
       (concat
        "<link rel=\"stylesheet\" href=\"https://unpkg.com/@knadh/oat/oat.min.css\">\n"
-       "<script defer src=\"https://antics-api.turtletech.us/antics.js\"></script>\n"
+       "<script defer src=\"https://antics-api.turtletech.us/antics.js\" data-token=\"5fddee7122a35c24ba0f1fa725b5d2c0\" data-errors=\"true\"></script>\n"
+       "<script defer src=\"https://snapper.turtletech.us/sembr.js\" data-sembr-engine=\"wasm\"></script>\n"
+       "<style>\n"
+       ".manual-services{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.5rem 1rem;padding:1rem 0;max-width:100%;box-sizing:border-box}\n"
+       ".manual-services a{display:inline-flex;align-items:center;min-height:44px;max-width:100%}\n"
+       ".manual-services img{max-width:100%;height:auto}\n"
+       "html:not([data-sembr]) .manual-services .sembr-toggle{display:none}\n"
+       ".manual-services button.sembr-toggle{min-height:44px;white-space:normal;color:inherit}\n"
+       ".manual-services :focus-visible{outline:2px solid currentColor;outline-offset:3px}\n"
+       ".manual-services .service-provider{font-size:.9em;text-decoration:underline}\n"
+       "@media(max-width:44rem){\n"
+       "  article,main,.document,.navigation-next,.navigation-prev,.rgdesc-hero span,.rgdesc-btn{min-width:0;overflow-wrap:anywhere}\n"
+       "  :is(article,main,.document) :is(code,.literal,.sig,.sig-param,.pre):not(pre *){white-space:normal;overflow-wrap:anywhere}\n"
+       "  .navigation-next,.navigation-prev,.navigation-title,.navigation-prev span,.navigation-next span{min-width:0;white-space:normal;overflow-wrap:anywhere}\n"
+       "  :is(article,main,.document) pre{max-width:100%;overflow-x:auto}\n"
+       "  :is(article,main,.document) table{display:block;max-width:100%;overflow-x:auto}\n"
+       "}\n"
+       "</style>\n"
        "<script>window.antics=window.antics||{event:function(){}};document.addEventListener('click',function(e){var a=e.target.closest('a');if(a&&a.hostname!==location.hostname)antics.event('Outbound Link',{url:a.href})});</script>\n"
        "<style>\n"
        "#content, main > div { max-width: 55em; margin: 0 auto; padding: var(--space-3, 1rem); overflow-wrap: anywhere; }\n"
@@ -115,17 +132,24 @@
 (setq org-html-validation-link nil)
 (setq org-html-postamble
       (concat
-       "<div style=\"text-align:center;padding:1rem 0;color:#666;font-size:0.85em;\">"
-       "<span style=\"display:inline-flex;align-items:center;gap:0.3em\">"
-       "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1em\" height=\"1em\" viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M7,20H4V4h3V20z M14,20h-3V12h3V20z M21,20h-3V8h3V20z\"/></svg>"
-       "<span>Analytics by <a href=\"https://antics.turtletech.us/\" target=\"_blank\" rel=\"noopener noreferrer\">Antics</a></span>"
-       "</span> "
-       "<span style=\"display:inline-flex;align-items:center;gap:0.3em\">"
-       "<span>provided by</span> "
-       "<span style=\"display:inline-flex;align-items:center;gap:0.3em\">"
-       "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1.2em\" height=\"1.2em\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><g fill-rule=\"evenodd\"><ellipse cx=\"32\" cy=\"11\" fill=\"#80D25B\" rx=\"7\" ry=\"9\"/><path fill=\"#80D25B\" d=\"M20.302104,46 C20.302104,46 17.1330329,55.8812548 20.6828149,59.7817355 C24.232597,63.6822162 26.8008673,63.215359 26.8008673,53.7414927 C26.8008673,44.2676263 20.302104,46 20.302104,46 Z\"/><path fill=\"#80D25B\" d=\"M38.302104,46 C38.302104,46 35.1330329,55.8812548 38.6828149,59.7817355 C42.232597,63.6822162 44.8008673,63.215359 44.8008673,53.7414927 C44.8008673,44.2676263 38.302104,46 38.302104,46 Z\" transform=\"matrix(-1 0 0 1 81.8 0)\"/><path fill=\"#80D25B\" d=\"M20.6227767,21.2218684 C20.6227767,21.2218684 13.956214,15.3844007 10.091955,16.0534044 C6.22769598,16.722408 6,22.2124633 6,23.9992899 C6,25.7861165 7.78917398,37.3159836 9.78726488,36.4967476 C11.7853558,35.6775115 13.7411938,27.959322 13.7411938,27.959322 15.6510232,30.2287702 18.609193,30.4630388\"/><path fill=\"#80D25B\" d=\"M57.6227767,21.2218684 C57.6227767,21.2218684 50.956214,15.3844007 47.091955,16.0534044 C43.227696,16.722408 43,22.2124633 43,23.9992899 C43,25.7861165 44.789174,37.3159836 46.7872649,36.4967476 C48.7853558,35.6775115 50.7411938,27.959322 50.7411938,27.959322 52.6510232,30.2287702 55.609193,30.4630388\" transform=\"matrix(-1 0 0 1 100.623 0)\"/><path fill=\"#BD7575\" stroke=\"#595959\" stroke-linecap=\"round\" stroke-width=\"2\" d=\"M32,53 C40.836556,53 48,44.4934102 48,34 C48,23.5065898 46.6814044,17 32,17 C17.3185956,17 16,23.5065898 16,34 C16,44.4934102 23.163444,53 32,53 Z\"/><polygon fill=\"#BD7575\" stroke=\"#595959\" stroke-linecap=\"round\" stroke-width=\"2\" points=\"32 22 38.928 26 38.928 34 32 38 25.072 34 25.072 26\"/><path stroke=\"#595959\" stroke-linecap=\"round\" stroke-width=\"2\" d=\"M30,8 C28.8954305,8 28,8.8954305 28,10\"/><path stroke=\"#595959\" stroke-linecap=\"round\" stroke-width=\"2\" d=\"M36,8 C34.8954305,8 34,8.8954305 34,10\" transform=\"matrix(-1 0 0 1 70 0)\"/><path stroke=\"#595959\" stroke-linecap=\"round\" stroke-width=\"2\" d=\"M32.1194396 38.1881507L32.1194396 52.4125899M32.0164956 21.7467197L32.0164956 17M25.2141026 26.0041506L17.737148 23.0721126M25.1254173 34.1534318L16.7659494 38.8876521\"/><path stroke=\"#595959\" stroke-linecap=\"round\" stroke-width=\"2\" d=\"M46.2141026,26.0041506 L38.737148,23.0721126\" transform=\"matrix(-1 0 0 1 84.951 0)\"/><path stroke=\"#595959\" stroke-linecap=\"round\" stroke-width=\"2\" d=\"M47.1254173,34.1534318 L38.7659494,38.8876521\" transform=\"matrix(-1 0 0 1 85.891 0)\"/></g></svg>"
-       "<a href=\"https://turtletech.us/\" target=\"_blank\" rel=\"noopener noreferrer\">TurtleTech ehf</a>"
-       "</span></span></div>"))
+       "<div class=\"manual-services\" role=\"group\" aria-label=\"Reading, citations and statistics\">\n"
+       "  <a href=\"https://antics.turtletech.us/share/5d2935ef-a4ba-4a35-a666-3b1fb966bd33\">\n"
+       "    <img src=\"badges/antics-badge.svg\" alt=\"Stats by Antics\" width=\"172\" height=\"36\" loading=\"lazy\" referrerpolicy=\"no-referrer\">\n"
+       "  </a>\n"
+       "  <a href=\"https://scimap.rgoswami.me/reports/vpn-proxyjump#adoption\">\n"
+       "    <img src=\"badges/meerkat-badge.svg\" alt=\"Tracked with Meerkat\" width=\"188\" height=\"36\" loading=\"lazy\" referrerpolicy=\"no-referrer\">\n"
+       "  </a>\n"
+       "  <a href=\"https://scimap.rgoswami.me/reports/vpn-proxyjump#citation\">\n"
+       "    <img src=\"badges/ookcite-badge.svg\" alt=\"Cite with OokCite\" width=\"172\" height=\"36\" loading=\"lazy\" referrerpolicy=\"no-referrer\">\n"
+       "  </a>\n"
+       "  <a href=\"https://snapper.turtletech.us/community/\">\n"
+       "    <img src=\"badges/snapper-badge.svg\" alt=\"Read with Snapper\" width=\"172\" height=\"36\" loading=\"lazy\" referrerpolicy=\"no-referrer\">\n"
+       "  </a>\n"
+       "  <button type=\"button\" class=\"sembr-toggle\" aria-pressed=\"false\">\n"
+       "    One sentence per line <span class=\"sembr-state\">off</span>\n"
+       "  </button>\n"
+       "  <a class=\"service-provider\" href=\"https://turtletech.us/\">TurtleTech ehf</a>\n"
+       "</div>\n"))
 (setq org-html-preamble nil)
 (setq org-html-htmlize-output-type nil)
 
