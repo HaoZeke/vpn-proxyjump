@@ -1,0 +1,4 @@
+[version]
+files = [
+  { path = "Dockerfile", text = 'org.opencontainers.image.version="{version}"' },
+]
