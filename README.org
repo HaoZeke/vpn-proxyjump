@@ -8,7 +8,7 @@
 :END:
 
 Use the [[#tutorial][tutorial]] for a first connection. The [[#reference][reference]] lists the settings,
-and [[#troubleshooting][troubleshooting]] covers failed connections. The [[https://github.com/HaoZeke/vpn-proxyjump/blob/main/readme.org][Org source]] is on GitHub.
+and [[#troubleshooting][troubleshooting]] covers failed connections. The [[https://github.com/HaoZeke/vpn-proxyjump/blob/main/README.org][Org source]] is on GitHub.
 
 A container image combining a VPN client ([[https://www.infradead.org/openconnect/][OpenConnect]] or [[https://github.com/adrienverge/openfortivpn][OpenFortiVPN]]) with an OpenSSH server, designed as an SSH =ProxyJump= host through a VPN tunnel.
 
@@ -280,26 +280,7 @@ GitHub Actions workflow builds multi-arch images (=linux/amd64=, =linux/arm64=) 
 :CUSTOM_ID: changelog
 :END:
 
-** v2.1.0
-
-- SSH host keys generated at runtime instead of build time. Mount =/etc/ssh/host_keys= as a named volume for persistence across image rebuilds.
-- Fixes =known_hosts= mismatch every time the GHCR image is rebuilt by CI.
-
-** v2.0.0 (breaking)
-
-- Runtime SSH user and public key via =SSH_USER_NAME= and =SSH_AUTHORIZED_KEY= env vars. No more =--build-arg USER_PUBLIC_KEY=.
-- =VPN_TOTP= env var for non-interactive two-factor auth.
-- Fixed: OpenSSH 10 rejects pubkey auth for locked accounts (=passwd -u= after =adduser=).
-- Fixed: =log()= wrote to stdout, corrupting credential pipes. Moved to stderr.
-- Replaced fragile =sed= sshd_config edits with a clean config write.
-
-** v1.0.0
-
-- OpenConnect and OpenFortiVPN backends.
-- Auto-reconnection, graceful shutdown, Docker =HEALTHCHECK=.
-- Non-interactive password via env var or secrets file.
-- GitHub Actions CI/CD for multi-arch builds.
-- =socat= and =mosh= included.
+[[https://github.com/HaoZeke/vpn-proxyjump/blob/main/CHANGELOG.md][CHANGELOG.md]] lists what changed in each release.
 
 * License
 :PROPERTIES:

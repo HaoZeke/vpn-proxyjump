@@ -1,4 +1,4 @@
-;;; publish.el --- Export readme.org to HTML with oat.ink  -*- lexical-binding: t; -*-
+;;; publish.el --- Export README.org to HTML with oat.ink  -*- lexical-binding: t; -*-
 
 (require 'ox-html)
 
@@ -153,5 +153,5 @@
 (setq org-html-preamble nil)
 (setq org-html-htmlize-output-type nil)
 
-(with-current-buffer (find-file-noselect "readme.org")
+(with-current-buffer (find-file-noselect "README.org")
   (org-html-export-to-html))
