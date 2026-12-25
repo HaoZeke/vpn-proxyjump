@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+title: "vpn-proxyjump"
+message: If you use this software, please cite it with the metadata from this file.
+type: software
+abstract: "VPN image for accessing intranets."
+authors:
+  - family-names: Goswami
+    given-names: Rohit
+    email: rgoswami@ieee.org
+    orcid: "https://orcid.org/0000-0002-2393-8056"
+repository-code: "https://github.com/HaoZeke/vpn-proxyjump"
+url: "https://vpnproxyjump.rgoswami.me/"
+license: MIT
+version: "2.1.0"
+date-released: "2026-12-17"
