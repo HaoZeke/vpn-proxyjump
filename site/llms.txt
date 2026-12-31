@@ -1,0 +1,16 @@
+# Virtual private network ProxyJump
+
+> Alpine container image pairing OpenConnect or OpenFortiVPN with OpenSSH for SSH ProxyJump access through a virtual private network (VPN) tunnel.
+
+- Manual: https://vpnproxyjump.rgoswami.me/
+- Source: https://github.com/HaoZeke/vpn-proxyjump
+- Background post: https://rgoswami.me/posts/remote-access-cvpn/
+- License: https://vpnproxyjump.rgoswami.me/LICENSE
+
+## Sections
+
+- [About](https://vpnproxyjump.rgoswami.me/#about): Overview of the container jumphost architecture.
+- [Tutorial](https://vpnproxyjump.rgoswami.me/#tutorial): First connection with Docker or Podman.
+- [Reference](https://vpnproxyjump.rgoswami.me/#reference): Runtime environment variables and host key persistence.
+- [Troubleshooting](https://vpnproxyjump.rgoswami.me/#troubleshooting): OpenSSH account state and tunnel device fixes.
+- [Changelog](https://vpnproxyjump.rgoswami.me/#changelog): Release history from v1.0.0 onward.
