@@ -29,9 +29,13 @@ jobs:
           pixi run htmlize
           mkdir -p _site
           mv readme.html _site/index.html
-          cp CNAME LICENSE _site/
+          cp CNAME LICENSE site/robots.txt site/sitemap.xml site/llms.txt site/og-card.png _site/
           cp -R badges _site/
           test -s _site/LICENSE
+          test -s _site/robots.txt
+          test -s _site/sitemap.xml
+          test -s _site/llms.txt
+          test -s _site/og-card.png
           grep -F 'href="LICENSE"' _site/index.html
 
       - name: Upload artifact
