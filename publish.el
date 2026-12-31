@@ -4,6 +4,23 @@
 
 (setq org-html-head
       (concat
+       "<meta name=\"description\" content=\"Alpine jumphost container pairing OpenConnect or OpenFortiVPN with OpenSSH for SSH ProxyJump access through a VPN tunnel.\">\n"
+       "<link rel=\"canonical\" href=\"https://vpnproxyjump.rgoswami.me/\">\n"
+       "<meta property=\"og:type\" content=\"website\">\n"
+       "<meta property=\"og:site_name\" content=\"VPN ProxyJump\">\n"
+       "<meta property=\"og:title\" content=\"VPN ProxyJump\">\n"
+       "<meta property=\"og:description\" content=\"Alpine jumphost container pairing OpenConnect or OpenFortiVPN with OpenSSH for SSH ProxyJump access through a VPN tunnel.\">\n"
+       "<meta property=\"og:url\" content=\"https://vpnproxyjump.rgoswami.me/\">\n"
+       "<meta property=\"og:image\" content=\"https://vpnproxyjump.rgoswami.me/og-card.png\">\n"
+       "<meta property=\"og:image:width\" content=\"1200\">\n"
+       "<meta property=\"og:image:height\" content=\"630\">\n"
+       "<meta property=\"og:image:alt\" content=\"VPN ProxyJump: Alpine jumphost pairing OpenConnect or OpenFortiVPN with OpenSSH for SSH ProxyJump access.\">\n"
+       "<meta name=\"twitter:card\" content=\"summary_large_image\">\n"
+       "<meta name=\"twitter:title\" content=\"VPN ProxyJump\">\n"
+       "<meta name=\"twitter:description\" content=\"Alpine jumphost container pairing OpenConnect or OpenFortiVPN with OpenSSH for SSH ProxyJump access through a VPN tunnel.\">\n"
+       "<meta name=\"twitter:image\" content=\"https://vpnproxyjump.rgoswami.me/og-card.png\">\n"
+       "<meta name=\"twitter:image:alt\" content=\"VPN ProxyJump: Alpine jumphost pairing OpenConnect or OpenFortiVPN with OpenSSH for SSH ProxyJump access.\">\n"
+       "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"SoftwareSourceCode\",\"name\":\"VPN ProxyJump\",\"description\":\"Alpine jumphost container pairing OpenConnect or OpenFortiVPN with OpenSSH for SSH ProxyJump access through a VPN tunnel.\",\"url\":\"https://vpnproxyjump.rgoswami.me/\",\"codeRepository\":\"https://github.com/HaoZeke/vpn-proxyjump\",\"image\":\"https://vpnproxyjump.rgoswami.me/og-card.png\",\"license\":\"https://opensource.org/licenses/MIT\",\"author\":{\"@type\":\"Person\",\"name\":\"Rohit Goswami\",\"url\":\"https://rgoswami.me/\"}}</script>\n"
        "<link rel=\"stylesheet\" href=\"https://unpkg.com/@knadh/oat/oat.min.css\">\n"
        "<script defer src=\"https://antics-api.turtletech.us/antics.js\" data-token=\"5fddee7122a35c24ba0f1fa725b5d2c0\" data-errors=\"true\"></script>\n"
        "<script defer src=\"https://snapper.turtletech.us/sembr.js\" data-sembr-engine=\"wasm\"></script>\n"
