@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "vpn-proxyjump",
+      "type": "skill-md",
+      "description": "Reference guide for VPN ProxyJump, an Alpine jumphost container pairing OpenConnect or OpenFortiVPN with OpenSSH for SSH ProxyJump access through a VPN tunnel.",
+      "url": "https://vpnproxyjump.rgoswami.me/.well-known/agent-skills/vpn-proxyjump/SKILL.md",
+      "digest": "sha256:43630bc6183edf4ed5745b242bc61ca075836e96ff82025f211fa3309749f7d4"
+    }
+  ]
+}
