@@ -4,8 +4,10 @@
 
 (setq org-html-head
       (concat
+       "<meta name=\"color-scheme\" content=\"light dark\">\n"
        "<meta name=\"description\" content=\"Alpine jumphost container pairing OpenConnect or OpenFortiVPN with OpenSSH for SSH ProxyJump access through a VPN tunnel.\">\n"
        "<link rel=\"canonical\" href=\"https://vpnproxyjump.rgoswami.me/\">\n"
+       "<link rel=\"service-doc\" href=\"https://vpnproxyjump.rgoswami.me/llms.txt\" type=\"text/markdown\">\n"
        "<meta property=\"og:type\" content=\"website\">\n"
        "<meta property=\"og:site_name\" content=\"VPN ProxyJump\">\n"
        "<meta property=\"og:title\" content=\"VPN ProxyJump\">\n"
@@ -24,6 +26,7 @@
        "<link rel=\"stylesheet\" href=\"https://unpkg.com/@knadh/oat/oat.min.css\">\n"
        "<script defer src=\"https://antics-api.turtletech.us/antics.js\" data-token=\"5fddee7122a35c24ba0f1fa725b5d2c0\" data-errors=\"true\"></script>\n"
        "<script defer src=\"https://snapper.turtletech.us/sembr.js\" data-sembr-engine=\"wasm\"></script>\n"
+       "<script defer src=\"webmcp.js\"></script>\n"
        "<style>\n"
        ".manual-services{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.5rem 1rem;padding:1rem 0;max-width:100%;box-sizing:border-box}\n"
        ".manual-services a{display:inline-flex;align-items:center;min-height:44px;max-width:100%}\n"

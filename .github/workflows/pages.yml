@@ -29,13 +29,19 @@ jobs:
           pixi run htmlize
           mkdir -p _site
           mv readme.html _site/index.html
-          cp CNAME LICENSE site/robots.txt site/sitemap.xml site/llms.txt site/og-card.png _site/
+          cp CNAME LICENSE site/robots.txt site/sitemap.xml site/llms.txt site/og-card.png site/webmcp.js _site/
+          cp -R site/.well-known _site/
+          touch _site/.nojekyll
           cp -R badges _site/
           test -s _site/LICENSE
           test -s _site/robots.txt
           test -s _site/sitemap.xml
           test -s _site/llms.txt
           test -s _site/og-card.png
+          test -s _site/webmcp.js
+          test -s _site/.well-known/security.txt
+          test -s _site/.well-known/agent-skills/index.json
+          test -f _site/.nojekyll
           grep -F 'href="LICENSE"' _site/index.html
 
       - name: Upload artifact
